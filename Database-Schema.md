@@ -30,7 +30,7 @@ Welcome to the BeTappd wiki!
 | style       | string    | not null              |
 | Brewery_id  | integer   | not null              |
 | abv         | integer   | not null              |
-| ibu         | integer   | not null              |
+| ibu         | integer   |                       |
 | rating      | integer   | not null              |
 | description | text      | not null              |
 | created_at  | datetime  | not null              |
