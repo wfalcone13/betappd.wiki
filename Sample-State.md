@@ -44,30 +44,57 @@
       user: {
         5: {
          id: 5,
-         name: 'william'
-         res_ids: [122,123,124]
-         sav_ids: [125,126,128]
+         first_name: 'william',
+         last_name:  'falcone',
+         username: 'wjf0003',
+         check_rev_ids: [122,123,124]
+         comment_ids: [125,126,128],
+         toast_ids: [300, 301, 333]
         } 
       } 
 
       checkin/reviews: {
           1:{   
            id: 1,
-           user_id: 5,
-           restaurant_id: 3,
+           author_id: 5,
+           beer_id: 3,
            body: 'this is a review!,
-           stars: 4
+           rating: 4,
+           comment_ids: [125,127,129],
+           toast_ids: [300]
          }
           2:{   
            id: 2,
-           user_id: 5,
-           restaurant_id: 2,
+           author_id: 3,
+           beer_id: 1,
            body: 'this is a review!,
-           stars: 4
+           rating: 3,
+           comment_ids: [135,137,139],
+           toast_ids: [320]
+         }
+        },
+      Comments: {
+           135:{
+             id: 135,
+             author_id: 5,
+             review_id 2,
+             body: 'this is a comment'
+             } 
          },
+      Toasts: {
+            320:{
+             author_id: 5,
+             review_id: 2
+             }
+         }, 
       Breweries: {
-
-         },
+           2:{   
+             id: 2,
+             name: 'Birra Peroni',
+             address: 'Roma, Roma Italy',
+             description: 'this is a description!
+             }
+         }
      },
 
      ui: {
@@ -79,7 +106,7 @@
      errors: {
       
        login: ["Incorrect username/password combination"],
-       booking: ["Time does not exist", "Party size not available"]
+       beer: ["Beer Already exists"]
      
       },
 
