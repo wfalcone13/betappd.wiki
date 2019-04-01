@@ -39,7 +39,7 @@ Welcome to the BeTappd wiki!
 * index on name
 
 
-## Reviews
+## checkins/reviews
 
 | Column Name      | Data Type | Details                        |
 |------------------|-----------|--------------------------------|
