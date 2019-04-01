@@ -34,4 +34,4 @@ The following routes, defined in App, will render components between NavBar and 
 * /profile/user_id
    * UseShow
     * ReviewIndex
-    * * ReviewIndexItem
+    * ReviewIndexItem
