@@ -60,7 +60,7 @@ Welcome to the BeTappd wiki!
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | author_id     | integer   | not null, indexed, foreign key |
-| review_id     | integer   | not null, indexed, foreign key |
+| checkin_id    | integer   | not null, indexed, foreign key |
 | body          | text      | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
@@ -77,12 +77,12 @@ Welcome to the BeTappd wiki!
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | author_id     | integer   | not null, indexed, foreign key |
-| review_id     | integer   | not null, indexed, foreign key |
+| checkin_id    | integer   | not null, indexed, foreign key |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
 * index on author_id 
-* index on review_id 
+* index on checkin_id 
 
 ## Brewery
 
