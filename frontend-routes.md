@@ -30,8 +30,8 @@ The following routes, defined in App, will render components between NavBar and 
 * /brewery/brewery_id
    * BreweryShow
      * ReviewIndex
-       *ReviewIndexItem
+       **ReviewIndexItem
 * /profile/user_id
    * UseShow
     * ReviewIndex
-        *ReviewIndexItem
+       **ReviewIndexItem
