@@ -18,10 +18,12 @@ The following routes, defined in App, will render components between NavBar and 
 * /signup
   * SessionForm
 * /home
+  * Search
   * ReviewIndex
     * ReviewIndexItem
       * Comment
       * Toast
+  * CreateBeerForm
 * /beer/beer_id
   * BeerShow
   * CheckInIndex
